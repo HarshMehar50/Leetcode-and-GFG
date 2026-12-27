@@ -1683,6 +1683,7 @@
 | [3815-sum-of-largest-prime-substrings](https://github.com/HarshMehar50/Leetcode-and-GFG/tree/master/3815-sum-of-largest-prime-substrings) |
 | [3842-number-of-ways-to-assign-edge-weights-ii](https://github.com/HarshMehar50/Leetcode-and-GFG/tree/master/3842-number-of-ways-to-assign-edge-weights-ii) |
 | [3868-find-maximum-area-of-a-triangle](https://github.com/HarshMehar50/Leetcode-and-GFG/tree/master/3868-find-maximum-area-of-a-triangle) |
+| [3894-traffic-signal-color](https://github.com/HarshMehar50/Leetcode-and-GFG/tree/master/3894-traffic-signal-color) |
 | [3907-count-prime-gap-balanced-subarrays](https://github.com/HarshMehar50/Leetcode-and-GFG/tree/master/3907-count-prime-gap-balanced-subarrays) |
 | [3936-split-array-by-prime-indices](https://github.com/HarshMehar50/Leetcode-and-GFG/tree/master/3936-split-array-by-prime-indices) |
 | [4050-minimum-days-to-score-exactly-n-points](https://github.com/HarshMehar50/Leetcode-and-GFG/tree/master/4050-minimum-days-to-score-exactly-n-points) |
@@ -2152,6 +2153,7 @@
 | [3838-weighted-word-mapping](https://github.com/HarshMehar50/Leetcode-and-GFG/tree/master/3838-weighted-word-mapping) |
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/HarshMehar50/Leetcode-and-GFG/tree/master/3872-find-most-frequent-vowel-and-consonant) |
 | [3884-first-matching-character-from-both-ends](https://github.com/HarshMehar50/Leetcode-and-GFG/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/HarshMehar50/Leetcode-and-GFG/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/HarshMehar50/Leetcode-and-GFG/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/HarshMehar50/Leetcode-and-GFG/tree/master/3983-subsequence-after-one-replacement) |
 ## Recursion
@@ -2827,6 +2829,7 @@
 | [3597-partition-string](https://github.com/HarshMehar50/Leetcode-and-GFG/tree/master/3597-partition-string) |
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/HarshMehar50/Leetcode-and-GFG/tree/master/3653-xor-after-range-multiplication-queries-i) |
 | [3838-weighted-word-mapping](https://github.com/HarshMehar50/Leetcode-and-GFG/tree/master/3838-weighted-word-mapping) |
+| [3894-traffic-signal-color](https://github.com/HarshMehar50/Leetcode-and-GFG/tree/master/3894-traffic-signal-color) |
 ## Combinatorics
 |  |
 | ------- |
